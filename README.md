@@ -6,7 +6,7 @@ One write-up of every experiment: the question as it was asked, 3–4 example vi
 
 **Metrics.** *1st frame* = IoU ≥ 0.5 on the first reappearance frame (main metric). *Within 20* = IoU ≥ 0.5 on any of the 20 reappearance frames. *mIoU* = mean IoU over them. Paired differences with 95% bootstrap CI; exact McNemar test.
 
-**Videos.** Green = GT box, red = predicted box (+ mask). The footer shows the phase (history / black gap / reappearance) with the view distance to the returning view, and ON TARGET / LOST on scored frames. The first and last reappearance frames are held for 1 s. The same example sequences recur across experiments:
+**Videos.** Each video is shown as an animated GIF (800 px wide, 5 fps; LaSOT 3 fps). Click a GIF, or the link under it, for the full-quality mp4. Green = GT box, red = predicted box (+ mask). The footer shows the phase (history / black gap / reappearance) with the view distance to the returning view, and ON TARGET / LOST on scored frames. The first and last reappearance frames are held for 1 s. The same example sequences recur across experiments:
 
 - **S1** `clip-002968_obj28` (keyboard)
 - **S2** `clip-002843_obj12` (can_tomato_sauce)
@@ -35,15 +35,15 @@ Front → Side → Back → Side → Front
 
 **Videos**
 
-<video src="videos/doc/A_clip-002968_obj28.mp4" controls width="100%"></video>
+[![A_clip-002968_obj28](gifs/doc/A_clip-002968_obj28.gif)](videos/doc/A_clip-002968_obj28.mp4)
 
 [A_clip-002968_obj28.mp4](videos/doc/A_clip-002968_obj28.mp4) — SAM 2.1: on target (0.98); SAM 3.1: on target (0.98); DAM4SAM: on target (0.99); SAMITE: on target (0.98)
 
-<video src="videos/doc/A_clip-002843_obj12.mp4" controls width="100%"></video>
+[![A_clip-002843_obj12](gifs/doc/A_clip-002843_obj12.gif)](videos/doc/A_clip-002843_obj12.mp4)
 
 [A_clip-002843_obj12.mp4](videos/doc/A_clip-002843_obj12.mp4) — SAM 2.1: on target (0.94); SAM 3.1: on target (0.93); DAM4SAM: on target (0.95); SAMITE: on target (0.94)
 
-<video src="videos/doc/A_clip-003215_obj6.mp4" controls width="100%"></video>
+[![A_clip-003215_obj6](gifs/doc/A_clip-003215_obj6.gif)](videos/doc/A_clip-003215_obj6.mp4)
 
 [A_clip-003215_obj6.mp4](videos/doc/A_clip-003215_obj6.mp4) — SAM 2.1: LOST (0.40); SAM 3.1: LOST (0.40); DAM4SAM: LOST (0.40); SAMITE: LOST (0.40)
 
@@ -78,15 +78,15 @@ Front → [Missing frames] → Back
 
 **Videos**
 
-<video src="videos/doc/B_clip-002968_obj28.mp4" controls width="100%"></video>
+[![B_clip-002968_obj28](gifs/doc/B_clip-002968_obj28.gif)](videos/doc/B_clip-002968_obj28.mp4)
 
 [B_clip-002968_obj28.mp4](videos/doc/B_clip-002968_obj28.mp4) — SAM 2.1: LOST (0.00); SAM 3.1: LOST (0.00); DAM4SAM: LOST (0.00); SAMITE: LOST (0.00)
 
-<video src="videos/doc/B_clip-002843_obj12.mp4" controls width="100%"></video>
+[![B_clip-002843_obj12](gifs/doc/B_clip-002843_obj12.gif)](videos/doc/B_clip-002843_obj12.mp4)
 
 [B_clip-002843_obj12.mp4](videos/doc/B_clip-002843_obj12.mp4) — SAM 2.1: LOST (0.00); SAM 3.1: LOST (0.00); DAM4SAM: LOST (0.00); SAMITE: LOST (0.00)
 
-<video src="videos/doc/B_clip-002554_obj29.mp4" controls width="100%"></video>
+[![B_clip-002554_obj29](gifs/doc/B_clip-002554_obj29.gif)](videos/doc/B_clip-002554_obj29.mp4)
 
 [B_clip-002554_obj29.mp4](videos/doc/B_clip-002554_obj29.mp4) — SAM 2.1: LOST (0.00); SAM 3.1: LOST (0.00); DAM4SAM: LOST (0.00); SAMITE: LOST (0.00)
 
@@ -131,15 +131,15 @@ For B and C, use matched reappearance frames and control the gap duration so tha
 
 **Videos**
 
-<video src="videos/doc/C_clip-002968_obj28.mp4" controls width="100%"></video>
+[![C_clip-002968_obj28](gifs/doc/C_clip-002968_obj28.gif)](videos/doc/C_clip-002968_obj28.mp4)
 
 [C_clip-002968_obj28.mp4](videos/doc/C_clip-002968_obj28.mp4) — SAM 2.1: on target (0.99); SAM 3.1: on target (0.98); DAM4SAM: on target (0.99); SAMITE: on target (0.99)
 
-<video src="videos/doc/C_clip-002843_obj12.mp4" controls width="100%"></video>
+[![C_clip-002843_obj12](gifs/doc/C_clip-002843_obj12.gif)](videos/doc/C_clip-002843_obj12.mp4)
 
 [C_clip-002843_obj12.mp4](videos/doc/C_clip-002843_obj12.mp4) — SAM 2.1: on target (0.93); SAM 3.1: on target (0.92); DAM4SAM: on target (0.93); SAMITE: on target (0.93)
 
-<video src="videos/doc/C_clip-002554_obj29.mp4" controls width="100%"></video>
+[![C_clip-002554_obj29](gifs/doc/C_clip-002554_obj29.gif)](videos/doc/C_clip-002554_obj29.mp4)
 
 [C_clip-002554_obj29.mp4](videos/doc/C_clip-002554_obj29.mp4) — SAM 2.1: on target (0.91); SAM 3.1: on target (0.88); DAM4SAM: LOST (0.41); SAMITE: on target (0.89)
 
@@ -204,15 +204,15 @@ Front → Side → Back → [Occlusion] → Two similar objects
 
 **Videos**
 
-<video src="videos/doc/D_clip-002843_obj12.mp4" controls width="100%"></video>
+[![D_clip-002843_obj12](gifs/doc/D_clip-002843_obj12.gif)](videos/doc/D_clip-002843_obj12.mp4)
 
 [D_clip-002843_obj12.mp4](videos/doc/D_clip-002843_obj12.mp4) — SAM 2.1: LOST (0.27); SAM 3.1: LOST (0.36); DAM4SAM: LOST (0.45); SAMITE: LOST (0.32)
 
-<video src="videos/doc/D_clip-002554_obj29.mp4" controls width="100%"></video>
+[![D_clip-002554_obj29](gifs/doc/D_clip-002554_obj29.gif)](videos/doc/D_clip-002554_obj29.mp4)
 
 [D_clip-002554_obj29.mp4](videos/doc/D_clip-002554_obj29.mp4) — SAM 2.1: LOST (0.23); SAM 3.1: LOST (0.24); DAM4SAM: LOST (0.28); SAMITE: LOST (0.25)
 
-<video src="videos/doc/D_clip-002982_obj12.mp4" controls width="100%"></video>
+[![D_clip-002982_obj12](gifs/doc/D_clip-002982_obj12.gif)](videos/doc/D_clip-002982_obj12.mp4)
 
 [D_clip-002982_obj12.mp4](videos/doc/D_clip-002982_obj12.mp4) — SAM 2.1: LOST (0.25); SAM 3.1: LOST (0.28); DAM4SAM: LOST (0.25); SAMITE: LOST (0.40)
 
@@ -264,19 +264,19 @@ C > E > B         Some incremental memory, with an initialization advantage
 
 **Videos**
 
-<video src="videos/doc/E_clip-002968_obj28.mp4" controls width="100%"></video>
+[![E_clip-002968_obj28](gifs/doc/E_clip-002968_obj28.gif)](videos/doc/E_clip-002968_obj28.mp4)
 
 [E_clip-002968_obj28.mp4](videos/doc/E_clip-002968_obj28.mp4) — SAM 2.1 B: unseen: LOST (0.00); SAM 2.1 E: seen online: LOST (0.00); SAM 2.1 C: seen at init: on target (0.99)
 
-<video src="videos/doc/E_dam4sam_clip-002968_obj28.mp4" controls width="100%"></video>
+[![E_dam4sam_clip-002968_obj28](gifs/doc/E_dam4sam_clip-002968_obj28.gif)](videos/doc/E_dam4sam_clip-002968_obj28.mp4)
 
 [E_dam4sam_clip-002968_obj28.mp4](videos/doc/E_dam4sam_clip-002968_obj28.mp4) — DAM4SAM B: unseen: LOST (0.00); DAM4SAM E: seen online: on target (0.99); DAM4SAM C: seen at init: on target (0.99)
 
-<video src="videos/doc/E_clip-002843_obj12.mp4" controls width="100%"></video>
+[![E_clip-002843_obj12](gifs/doc/E_clip-002843_obj12.gif)](videos/doc/E_clip-002843_obj12.mp4)
 
 [E_clip-002843_obj12.mp4](videos/doc/E_clip-002843_obj12.mp4) — SAM 2.1 B: unseen: LOST (0.00); SAM 2.1 E: seen online: LOST (0.00); SAM 2.1 C: seen at init: on target (0.93)
 
-<video src="videos/doc/E_clip-003215_obj6.mp4" controls width="100%"></video>
+[![E_clip-003215_obj6](gifs/doc/E_clip-003215_obj6.gif)](videos/doc/E_clip-003215_obj6.mp4)
 
 [E_clip-003215_obj6.mp4](videos/doc/E_clip-003215_obj6.mp4) — SAM 2.1 B: unseen: LOST (0.41); SAM 2.1 E: seen online: LOST (0.41); SAM 2.1 C: seen at init: LOST (0.41)
 
@@ -347,19 +347,19 @@ Also test mask memory and object pointers independently: F-A mask only, F-B poin
 
 **Videos**
 
-<video src="videos/doc/F_clip-002968_obj28.mp4" controls width="100%"></video>
+[![F_clip-002968_obj28](gifs/doc/F_clip-002968_obj28.gif)](videos/doc/F_clip-002968_obj28.mp4)
 
 [F_clip-002968_obj28.mp4](videos/doc/F_clip-002968_obj28.mp4) — E: nothing protected: LOST (0.00); F1: random frame: on target (0.99); F5: oracle closest view: on target (0.99); C: seen at init: on target (0.99)
 
-<video src="videos/doc/F_clip-002843_obj12.mp4" controls width="100%"></video>
+[![F_clip-002843_obj12](gifs/doc/F_clip-002843_obj12.gif)](videos/doc/F_clip-002843_obj12.mp4)
 
 [F_clip-002843_obj12.mp4](videos/doc/F_clip-002843_obj12.mp4) — E: nothing protected: LOST (0.00); F1: random frame: LOST (0.08); F5: oracle closest view: on target (0.94); C: seen at init: on target (0.93)
 
-<video src="videos/doc/F_clip-003215_obj6.mp4" controls width="100%"></video>
+[![F_clip-003215_obj6](gifs/doc/F_clip-003215_obj6.gif)](videos/doc/F_clip-003215_obj6.mp4)
 
 [F_clip-003215_obj6.mp4](videos/doc/F_clip-003215_obj6.mp4) — E: nothing protected: LOST (0.41); F1: random frame: LOST (0.41); F5: oracle closest view: LOST (0.41); C: seen at init: LOST (0.41)
 
-<video src="videos/doc/F_components_clip-002968_obj28.mp4" controls width="100%"></video>
+[![F_components_clip-002968_obj28](gifs/doc/F_components_clip-002968_obj28.gif)](videos/doc/F_components_clip-002968_obj28.mp4)
 
 [F_components_clip-002968_obj28.mp4](videos/doc/F_components_clip-002968_obj28.mp4) — E: nothing protected: LOST (0.00); F5-A: mask memory only: on target (0.99); F5-B: object pointer only: LOST (0.00); F5-C: both: on target (0.99)
 
@@ -452,15 +452,15 @@ If performance changes sharply around the 6-frame and 15-frame memory boundaries
 
 **Videos**
 
-<video src="videos/doc/G_clip-002554_obj29.mp4" controls width="100%"></video>
+[![G_clip-002554_obj29](gifs/doc/G_clip-002554_obj29.gif)](videos/doc/G_clip-002554_obj29.mp4)
 
 [G_clip-002554_obj29.mp4](videos/doc/G_clip-002554_obj29.mp4) — a=1: seen view 2 frames back: on target (0.89); a=5: 6 frames back (last in window): LOST (0.37); a=7: 8 frames back (out of window): LOST (0.00); a=15: 16 frames back: LOST (0.00)
 
-<video src="videos/doc/G_clip-002968_obj28.mp4" controls width="100%"></video>
+[![G_clip-002968_obj28](gifs/doc/G_clip-002968_obj28.gif)](videos/doc/G_clip-002968_obj28.mp4)
 
 [G_clip-002968_obj28.mp4](videos/doc/G_clip-002968_obj28.mp4) — a=1: seen view 2 frames back: on target (0.99); a=5: 6 frames back (last in window): on target (0.99); a=7: 8 frames back (out of window): LOST (0.00); a=15: 16 frames back: LOST (0.00)
 
-<video src="videos/doc/G_clip-002843_obj12.mp4" controls width="100%"></video>
+[![G_clip-002843_obj12](gifs/doc/G_clip-002843_obj12.gif)](videos/doc/G_clip-002843_obj12.mp4)
 
 [G_clip-002843_obj12.mp4](videos/doc/G_clip-002843_obj12.mp4) — a=1: seen view 2 frames back: on target (0.92); a=5: 6 frames back (last in window): on target (0.94); a=7: 8 frames back (out of window): LOST (0.00); a=15: 16 frames back: LOST (0.00)
 
@@ -521,15 +521,15 @@ The objective is to approach F5's 96% recovery using only available observations
 
 **Videos**
 
-<video src="videos/doc/H_clip-002968_obj28.mp4" controls width="100%"></video>
+[![H_clip-002968_obj28](gifs/doc/H_clip-002968_obj28.gif)](videos/doc/H_clip-002968_obj28.mp4)
 
 [H_clip-002968_obj28.mp4](videos/doc/H_clip-002968_obj28.mp4) — E: nothing protected: LOST (0.00); H1: DINOv2 global: on target (0.99); H4: DINOv3 dense: on target (0.99); F5: oracle view: on target (0.99)
 
-<video src="videos/doc/H_clip-002843_obj12.mp4" controls width="100%"></video>
+[![H_clip-002843_obj12](gifs/doc/H_clip-002843_obj12.gif)](videos/doc/H_clip-002843_obj12.mp4)
 
 [H_clip-002843_obj12.mp4](videos/doc/H_clip-002843_obj12.mp4) — E: nothing protected: LOST (0.00); H1: DINOv2 global: on target (0.93); H4: DINOv3 dense: on target (0.94); F5: oracle view: on target (0.94)
 
-<video src="videos/doc/H_clip-003215_obj6.mp4" controls width="100%"></video>
+[![H_clip-003215_obj6](gifs/doc/H_clip-003215_obj6.gif)](videos/doc/H_clip-003215_obj6.mp4)
 
 [H_clip-003215_obj6.mp4](videos/doc/H_clip-003215_obj6.mp4) — E: nothing protected: LOST (0.41); H1: DINOv2 global: LOST (0.41); H4: DINOv3 dense: LOST (0.41); F5: oracle view: LOST (0.41)
 
@@ -598,15 +598,15 @@ Matrix: Method × {B: Unseen, E: Seen, Benefit of prior exposure}
 
 **Videos**
 
-<video src="videos/doc/I_clip-002968_obj28.mp4" controls width="100%"></video>
+[![I_clip-002968_obj28](gifs/doc/I_clip-002968_obj28.gif)](videos/doc/I_clip-002968_obj28.mp4)
 
 [I_clip-002968_obj28.mp4](videos/doc/I_clip-002968_obj28.mp4) — B unseen: default: LOST (0.00); B unseen: + H4 retrieval: LOST (0.00); E seen: default: LOST (0.00); E seen: + H4 retrieval: on target (0.99)
 
-<video src="videos/doc/I_clip-002843_obj12.mp4" controls width="100%"></video>
+[![I_clip-002843_obj12](gifs/doc/I_clip-002843_obj12.gif)](videos/doc/I_clip-002843_obj12.mp4)
 
 [I_clip-002843_obj12.mp4](videos/doc/I_clip-002843_obj12.mp4) — B unseen: default: LOST (0.00); B unseen: + H4 retrieval: LOST (0.00); E seen: default: LOST (0.00); E seen: + H4 retrieval: on target (0.94)
 
-<video src="videos/doc/I_clip-003215_obj6.mp4" controls width="100%"></video>
+[![I_clip-003215_obj6](gifs/doc/I_clip-003215_obj6.gif)](videos/doc/I_clip-003215_obj6.mp4)
 
 [I_clip-003215_obj6.mp4](videos/doc/I_clip-003215_obj6.mp4) — B unseen: default: LOST (0.41); B unseen: + H4 retrieval: LOST (0.41); E seen: default: LOST (0.41); E seen: + H4 retrieval: LOST (0.41)
 
@@ -671,15 +671,15 @@ Can we obtain the performance of full-history retrieval using only four or eight
 
 **Videos**
 
-<video src="videos/doc/J_clip-002968_obj28.mp4" controls width="100%"></video>
+[![J_clip-002968_obj28](gifs/doc/J_clip-002968_obj28.gif)](videos/doc/J_clip-002968_obj28.mp4)
 
 [J_clip-002968_obj28.mp4](videos/doc/J_clip-002968_obj28.mp4) — FIFO, 8 stored: LOST (0.00); Diversity, 4 stored: LOST (0.00); Diversity, 8 stored: on target (0.99); All history (H4): on target (0.99)
 
-<video src="videos/doc/J_clip-002843_obj12.mp4" controls width="100%"></video>
+[![J_clip-002843_obj12](gifs/doc/J_clip-002843_obj12.gif)](videos/doc/J_clip-002843_obj12.mp4)
 
 [J_clip-002843_obj12.mp4](videos/doc/J_clip-002843_obj12.mp4) — FIFO, 8 stored: LOST (0.00); Diversity, 4 stored: LOST (0.00); Diversity, 8 stored: on target (0.93); All history (H4): on target (0.94)
 
-<video src="videos/doc/J_clip-003215_obj6.mp4" controls width="100%"></video>
+[![J_clip-003215_obj6](gifs/doc/J_clip-003215_obj6.gif)](videos/doc/J_clip-003215_obj6.mp4)
 
 [J_clip-003215_obj6.mp4](videos/doc/J_clip-003215_obj6.mp4) — FIFO, 8 stored: LOST (0.41); Diversity, 4 stored: LOST (0.41); Diversity, 8 stored: LOST (0.41); All history (H4): LOST (0.41)
 
@@ -777,19 +777,19 @@ Download LaSOT (Large-scale Single Object Tracking) dataset only viewpoint chang
 
 **Videos** (46 sequences where DAM4SAM fails; 4 shown here, the other 42 are not in this repo). Three panels, one per tracker; green = GT box, red = predicted box, FAIL while that tracker is in a failure event. Each video opens with 2 s of frame 1 and its init box, then shows 2 s before to 1 s after every failure event (capped at 8 s) and the recovery frame; the frame counter shows where it jumps.
 
-<video src="videos/lasot/sheep-19.mp4" controls width="100%"></video>
+[![sheep-19](gifs/lasot/sheep-19.gif)](videos/lasot/sheep-19.mp4)
 
 [sheep-19.mp4](videos/lasot/sheep-19.mp4) — SAM 2.1: 4 event(s), longest 238 frames from frame 3432, recovered at 3689; SAM 3.1: 4 event(s), longest 1043 frames from frame 3432, never recovered; DAM4SAM: 3 event(s), longest 1887 frames from frame 1355, recovered at 3242
 
-<video src="videos/lasot/helmet-13.mp4" controls width="100%"></video>
+[![helmet-13](gifs/lasot/helmet-13.gif)](videos/lasot/helmet-13.mp4)
 
 [helmet-13.mp4](videos/lasot/helmet-13.mp4) — SAM 2.1: 14 event(s), longest 97 frames from frame 2189, recovered at 2306; SAM 3.1: 8 event(s), longest 108 frames from frame 1511, recovered at 2184; DAM4SAM: 10 event(s), longest 873 frames from frame 2249, never recovered
 
-<video src="videos/lasot/tank-14.mp4" controls width="100%"></video>
+[![tank-14](gifs/lasot/tank-14.gif)](videos/lasot/tank-14.mp4)
 
 [tank-14.mp4](videos/lasot/tank-14.mp4) — SAM 2.1: 2 event(s), longest 2808 frames from frame 529, never recovered; SAM 3.1: 1 event(s), longest 73 frames from frame 529, recovered at 602; DAM4SAM: 2 event(s), longest 840 frames from frame 529, recovered at 1369
 
-<video src="videos/lasot/racing-9.mp4" controls width="100%"></video>
+[![racing-9](gifs/lasot/racing-9.gif)](videos/lasot/racing-9.mp4)
 
 [racing-9.mp4](videos/lasot/racing-9.mp4) — SAM 2.1: 5 event(s), longest 816 frames from frame 956, recovered at 1788; SAM 3.1: 11 event(s), longest 402 frames from frame 2467, never recovered; DAM4SAM: 9 event(s), longest 815 frames from frame 956, recovered at 1792
 
